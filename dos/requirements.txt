@@ -1,0 +1,2 @@
+# Replit için gerekli paketler
+# Bu dosya Replit'te otomatik olarak yüklenecek
